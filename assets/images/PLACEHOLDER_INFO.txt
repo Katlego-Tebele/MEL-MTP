@@ -1,0 +1,87 @@
+MEL & MTP Website - Image Placeholders
+
+This folder should contain the following images:
+
+REQUIRED IMAGES:
+================
+
+1. logo.png (500x500px)
+   - MEL & MTP organization logo
+   - PNG format with transparent background
+   - Used in: Navigation, Footer, Loading screen
+
+2. favicon.png (32x32px or 64x64px)
+   - Small icon for browser tab
+   - Created from main logo
+   - PNG format
+
+3. classroom-1.jpg (1920x1080px recommended)
+   - Classroom or learning session photo
+   - Used as hero background on homepage
+   - JPG format
+
+4. classroom-2.jpg (1920x1080px recommended)
+   - Another classroom/learning photo
+   - Used in content sections
+   - JPG format
+
+5. trophy.jpg (800x600px recommended)
+   - Photo of trophy or award
+   - Used in achievements section
+   - JPG format
+
+6. certificate.jpg (1200x900px recommended)
+   - Certificate of achievement photo
+   - Should be rotated/straightened
+   - Used in achievements section
+   - JPG format
+
+7. achievement.jpg (800x600px recommended)
+   - Learner achievement photo
+   - Used in gallery (with consent)
+   - JPG format
+
+8. programme-1.jpg (800x600px recommended)
+   - Programme or activity photo
+   - Used in gallery
+   - JPG format
+
+OPTIONAL IMAGES:
+================
+
+director-placeholder.jpg
+   - Placeholder for director's photo
+   - Will be replaced with actual photo later
+
+pattern.png
+   - Optional decorative pattern
+   - Used in page headers
+
+IMPORTANT NOTES:
+================
+
+1. All images should be optimized for web (compressed)
+2. Remove WhatsApp interface elements from screenshots
+3. Only use learner photos with proper consent
+4. Maintain aspect ratios when resizing
+5. Use JPG for photos, PNG for logos/graphics
+
+FILE SIZE GUIDELINES:
+====================
+
+- Logo: Under 100KB
+- Favicon: Under 10KB
+- Photos: 200-500KB each (compressed)
+- Keep total page size under 2MB for fast loading
+
+TEMPORARY SOLUTION:
+===================
+
+Until you upload real images, the website will show:
+- Broken image icons
+- Or use browser's default missing image placeholder
+
+The website structure and functionality will still work perfectly.
+Once you upload images with the correct names, they will display automatically.
+
+For detailed instructions, see: IMAGE_UPLOAD_INSTRUCTIONS.md

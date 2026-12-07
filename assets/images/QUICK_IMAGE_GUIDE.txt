@@ -1,0 +1,49 @@
+MEL & MTP - QUICK IMAGE UPLOAD GUIDE
+====================================
+
+Upload these 8 images to this folder:
+
+1. logo.png
+   - Your MEL & MTP logo
+   - Transparent background
+   - 500x500px
+
+2. favicon.png  
+   - Small version of logo for browser tab
+   - 32x32px or 64x64px
+
+3. classroom-1.jpg
+   - Main classroom/learning photo
+   - Used as hero background
+   - 1920x1080px recommended
+
+4. classroom-2.jpg
+   - Second classroom photo
+   - Used in content sections
+   - 1920x1080px recommended
+
+5. trophy.jpg
+   - Trophy or award photo
+   - 800x600px recommended
+
+6. certificate.jpg
+   - Certificate photo (straighten first!)
+   - 1200x900px recommended
+
+7. achievement.jpg
+   - Learner achievement photo
+   - 800x600px recommended
+
+8. programme-1.jpg
+   - Programme activity photo
+   - 800x600px recommended
+
+IMPORTANT:
+- Remove WhatsApp interface elements from screenshots
+- Rotate/straighten images as needed
+- Compress images for web (use tinypng.com)
+- Only use learner photos with consent
+
+Once uploaded, refresh your website - images will display automatically!
+
+Need help? See IMAGE_UPLOAD_INSTRUCTIONS.md

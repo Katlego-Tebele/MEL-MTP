@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | MEL & MTP</title>
+    <meta name="description" content="Register for MEL & MTP extra lessons and educational programmes. Join us today and start your journey to academic excellence.">
+    <meta name="keywords" content="registration, enroll, sign up, extra lessons, academic support">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="MEL & MTP Logo">
+                    <div class="logo-text">
+                        <span class="logo-name">MEL & MTP</span>
+                        <span class="logo-tagline">Learn Today. Lead Tomorrow.</span>
+                    </div>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="subjects.html">Subjects</a></li>
+                    <li><a href="gallery.html">Achievements & Gallery</a></li>
+                    <li><a href="registration.html" class="active">Registration</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Learner Registration</h1>
+            <p>Start your journey to academic excellence with MEL & MTP</p>
+        </div>
+    </section>
+
+    <!-- Registration Information -->
+    <section class="registration-info section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Register for Our Programmes</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Complete the registration enquiry form below and our team will contact you to confirm your registration and provide further information about our programmes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="registration-form-section section-padding bg-light">
+        <div class="container">
+            <div class="form-container">
+                <form id="registrationForm" class="registration-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="learnerName">Learner's Full Name <span class="required">*</span></label>
+                            <input type="text" id="learnerName" name="learnerName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guardianName">Parent / Guardian's Name <span class="required">*</span></label>
+                            <input type="text" id="guardianName" name="guardianName" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactNumber">Contact Number <span class="required">*</span></label>
+                            <input type="tel" id="contactNumber" name="contactNumber" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="schoolName">School Name <span class="required">*</span></label>
+                            <input type="text" id="schoolName" name="schoolName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="grade">Current Grade <span class="required">*</span></label>
+                            <select id="grade" name="grade" required>
+                                <option value="">Select Grade</option>
+                                <option value="Grade 7">Grade 7</option>
+                                <option value="Grade 8">Grade 8</option>
+                                <option value="Grade 9">Grade 9</option>
+                                <option value="Grade 10">Grade 10</option>
+                                <option value="Grade 11">Grade 11</option>
+                                <option value="Grade 12">Grade 12</option>
+                                <option value="Matric Rewrite">Matric Rewrite</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Subjects Requiring Assistance <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Mathematics">
+                                <span>Mathematics</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Mathematical Literacy">
+                                <span>Mathematical Literacy</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Physical Sciences">
+                                <span>Physical Sciences</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Life Sciences">
+                                <span>Life Sciences</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Natural Sciences">
+                                <span>Natural Sciences</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Economics">
+                                <span>Economics</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="EMS">
+                                <span>EMS</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Business Studies">
+                                <span>Business Studies</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Accounting">
+                                <span>Accounting</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Agricultural Sciences">
+                                <span>Agricultural Sciences</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="Geography">
+                                <span>Geography</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="subjects" value="English">
+                                <span>English</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="programme">Programme of Interest <span class="required">*</span></label>
+                        <select id="programme" name="programme" required>
+                            <option value="">Select Programme</option>
+                            <option value="Extra Lessons">Extra Lessons</option>
+                            <option value="Holiday Classes">Holiday Classes</option>
+                            <option value="Examination Preparation">Examination Preparation</option>
+                            <option value="Three-Day Camps">Three-Day Camps (Grades 10-12)</option>
+                            <option value="Weekly Interventions">Weekly Interventions</option>
+                            <option value="One-on-One Sessions">One-on-One Sessions</option>
+                            <option value="Matric Rewrite">Matric Rewrite</option>
+                            <option value="Multiple Programmes">Multiple Programmes</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalInfo">Additional Information</label>
+                        <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Please share any additional information or specific requirements..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label consent-label">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <span>I consent to MEL & MTP contacting me via WhatsApp and/or telephone regarding this registration enquiry. I understand that the information provided will be used solely for registration purposes and handled with confidentiality. <span class="required">*</span></span>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> Submit Registration Enquiry
+                        </button>
+                    </div>
+
+                    <p class="form-note">
+                        <i class="fas fa-info-circle"></i> 
+                        After submitting this form, you will be redirected to WhatsApp to send your registration enquiry. Our team will then contact you to confirm your registration and provide further details about our programmes.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Benefits -->
+    <section class="registration-benefits section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What You'll Receive</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Quality Education</h4>
+                    <p>Expert tuition and comprehensive academic support</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Personal Attention</h4>
+                    <p>Small group sessions ensuring individual support</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Progress Tracking</h4>
+                    <p>Regular assessments and feedback on development</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Motivational Support</h4>
+                    <p>Building confidence and positive learning attitudes</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Exam Preparation</h4>
+                    <p>Comprehensive readiness for all assessments</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Supportive Environment</h4>
+                    <p>Welcoming community focused on success</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Notice -->
+    <section class="privacy-notice section-padding bg-light">
+        <div class="container">
+            <div class="privacy-content">
+                <h3><i class="fas fa-shield-alt"></i> Privacy Notice</h3>
+                <p>MEL & MTP values your privacy. The information you provide in this registration form will be used solely for the purpose of processing your registration enquiry and communicating with you about our educational programmes.</p>
+                <p>Your information will be shared via WhatsApp to our contact number for registration processing. We handle all personal information with strict confidentiality and in accordance with privacy best practices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="MEL & MTP Logo">
+                        <h3>MEL & MTP</h3>
+                    </div>
+                    <p class="footer-tagline">Mahlodee Extra Lessons & Motivational Talk Program</p>
+                    <p class="footer-slogan">"Learn Today and Lead Tomorrow"</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="subjects.html">Subjects</a></li>
+                        <li><a href="gallery.html">Achievements & Gallery</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> 076 450 1868</li>
+                        <li><i class="fas fa-phone"></i> 076 520 2005</li>
+                        <li><i class="fas fa-envelope"></i> [Email to be provided]</li>
+                        <li><i class="fas fa-map-marker-alt"></i> P.O. Box 60, Moetladimo, 0891</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <p class="footer-privacy">Your privacy is important to us. We handle all information with care and confidentiality.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> MEL & MTP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/27764501868?text=Hello%20MEL%20%26%20MTP%2C%20I%20would%20like%20to%20enquire%20about%20your%20extra%20lessons%20and%20educational%20programmes." class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

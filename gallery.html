@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements & Gallery | MEL & MTP</title>
+    <meta name="description" content="View MEL & MTP's achievements, classroom activities, academic awards, and gallery showcasing learner success and excellence.">
+    <meta name="keywords" content="academic achievements, awards, gallery, classroom activities, learner success">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="MEL & MTP Logo">
+                    <div class="logo-text">
+                        <span class="logo-name">MEL & MTP</span>
+                        <span class="logo-tagline">Learn Today. Lead Tomorrow.</span>
+                    </div>
+                </div>
+                
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="subjects.html">Subjects</a></li>
+                    <li><a href="gallery.html" class="active">Achievements & Gallery</a></li>
+                    <li><a href="registration.html">Registration</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1>Achievements & Gallery</h1>
+            <p>Celebrating excellence, hard work, and academic success</p>
+        </div>
+    </section>
+
+    <!-- Featured Achievement Section -->
+    <section class="featured-achievement section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Celebrating Hard Work and Academic Excellence</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">At MEL & MTP, we recognize and celebrate the achievements of our learners. Through dedication, hard work, and perseverance, our learners continue to excel academically and develop into confident, capable individuals.</p>
+            </div>
+            <div class="achievement-highlight">
+                <div class="achievement-content">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>December 2025 Academic Recognition</h3>
+                    <p>We are proud to celebrate the academic achievements of our learners who demonstrated exceptional dedication and excellence throughout the year. Their success is a testament to hard work, commitment, and the supportive learning environment at MEL & MTP.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-section section-padding bg-light">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="classroom">Classroom Sessions</button>
+                <button class="filter-btn" data-filter="programmes">Academic Programmes</button>
+                <button class="filter-btn" data-filter="awards">Awards & Trophies</button>
+                <button class="filter-btn" data-filter="certificates">Certificates</button>
+                <button class="filter-btn" data-filter="achievements">Learner Achievements</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Classroom Sessions -->
+                <div class="gallery-item" data-category="classroom">
+                    <img src="assets/images/classroom-1.jpg" alt="Classroom Learning Session" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Classroom Session</h4>
+                        <p>Engaged learners during extra lessons</p>
+                        <button class="view-btn" onclick="openLightbox(0)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="classroom">
+                    <img src="assets/images/classroom-2.jpg" alt="Interactive Learning" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Interactive Learning</h4>
+                        <p>Collaborative learning environment</p>
+                        <button class="view-btn" onclick="openLightbox(1)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Programmes -->
+                <div class="gallery-item" data-category="programmes">
+                    <img src="assets/images/programme-1.jpg" alt="Academic Programme" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Academic Programme</h4>
+                        <p>Educational activities and support</p>
+                        <button class="view-btn" onclick="openLightbox(2)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Awards -->
+                <div class="gallery-item" data-category="awards">
+                    <img src="assets/images/trophy.jpg" alt="Academic Awards" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Academic Awards</h4>
+                        <p>Recognizing excellence and achievement</p>
+                        <button class="view-btn" onclick="openLightbox(3)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Certificates -->
+                <div class="gallery-item" data-category="certificates">
+                    <img src="assets/images/certificate.jpg" alt="Academic Certificate" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Academic Recognition</h4>
+                        <p>Certificate of achievement</p>
+                        <button class="view-btn" onclick="openLightbox(4)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="gallery-item" data-category="achievements">
+                    <img src="assets/images/achievement.jpg" alt="Learner Achievement" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Learner Achievement</h4>
+                        <p>Celebrating academic success</p>
+                        <button class="view-btn" onclick="openLightbox(5)">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Achievements -->
+    <section class="achievements-stats section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Commitment to Excellence</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Recognition</h3>
+                    <p>Regular acknowledgment of learner achievements and academic progress</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Excellence</h3>
+                    <p>Commitment to quality education and outstanding learner support</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Dedication</h3>
+                    <p>Supporting learners on their journey to academic success</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Development</h3>
+                    <p>Fostering both academic excellence and personal growth</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <span class="lightbox-prev">&#10094;</span>
+        <span class="lightbox-next">&#10095;</span>
+        <img class="lightbox-content" id="lightbox-img" alt="Gallery Image">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <!-- Call to Action -->
+    <section class="cta-section section-padding bg-primary">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Be Part of Our Success Story</h2>
+                <p>Join MEL & MTP and experience academic excellence and personal growth.</p>
+                <div class="cta-buttons">
+                    <a href="registration.html" class="btn btn-white">Register Now</a>
+                    <a href="contact.html" class="btn btn-outline-white">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="MEL & MTP Logo">
+                        <h3>MEL & MTP</h3>
+                    </div>
+                    <p class="footer-tagline">Mahlodee Extra Lessons & Motivational Talk Program</p>
+                    <p class="footer-slogan">"Learn Today and Lead Tomorrow"</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="subjects.html">Subjects</a></li>
+                        <li><a href="gallery.html">Achievements & Gallery</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> 076 450 1868</li>
+                        <li><i class="fas fa-phone"></i> 076 520 2005</li>
+                        <li><i class="fas fa-envelope"></i> [Email to be provided]</li>
+                        <li><i class="fas fa-map-marker-alt"></i> P.O. Box 60, Moetladimo, 0891</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <p class="footer-privacy">Your privacy is important to us. We handle all information with care and confidentiality.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> MEL & MTP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/27764501868?text=Hello%20MEL%20%26%20MTP%2C%20I%20would%20like%20to%20enquire%20about%20your%20extra%20lessons%20and%20educational%20programmes." class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
