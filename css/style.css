@@ -1851,6 +1851,15 @@ h4 { font-size: 1.25rem; }
         display: flex;
     }
     
+    /* Fix hero background for tablets and mobile */
+    .hero {
+        background-attachment: scroll;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    }
+    
     .hero-title {
         font-size: 2.5rem;
     }
@@ -1889,6 +1898,15 @@ h4 { font-size: 1.25rem; }
     
     .section-padding {
         padding: 60px 0;
+    }
+    
+    /* Fix hero background for mobile devices */
+    .hero {
+        background-attachment: scroll;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
     }
     
     .hero-title {
@@ -1973,6 +1991,17 @@ h4 { font-size: 1.25rem; }
 
 /* Small mobile devices (max-width: 480px) */
 @media (max-width: 480px) {
+    /* Ensure hero displays properly on small screens */
+    .hero {
+        background-attachment: scroll;
+        background-size: cover;
+        background-position: center center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+    
     .hero-title {
         font-size: 1.75rem;
     }
@@ -1992,6 +2021,62 @@ h4 { font-size: 1.25rem; }
     
     .subject-tabs {
         gap: 10px;
+    }
+}
+
+/* Extra small mobile devices (max-width: 414px) - iPhone 14 Pro Max, etc. */
+@media (max-width: 414px) {
+    .hero {
+        background-attachment: scroll !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        min-height: 100vh;
+    }
+}
+
+/* iPhone 14, 13, 12 Pro (max-width: 390px) */
+@media (max-width: 390px) {
+    .hero {
+        background-attachment: scroll !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        min-height: 100vh;
+    }
+}
+
+/* iPhone SE, iPhone 12 mini (max-width: 375px) */
+@media (max-width: 375px) {
+    .hero {
+        background-attachment: scroll !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        min-height: 100vh;
+    }
+    
+    .hero-content {
+        padding: 0 15px;
+    }
+}
+
+/* Very small devices (max-width: 320px) - iPhone SE 1st gen */
+@media (max-width: 320px) {
+    .hero {
+        background-attachment: scroll !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        min-height: 100vh;
+    }
+    
+    .hero-content {
+        padding: 0 10px;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
     }
 }
 

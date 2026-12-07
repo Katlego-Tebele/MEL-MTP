@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile Hero Background Test - MEL & MTP</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+        }
+        
+        .test-info {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+            z-index: 9999;
+            font-size: 12px;
+            max-width: 200px;
+        }
+        
+        .test-info h3 {
+            margin-bottom: 10px;
+            color: #102440;
+            font-size: 14px;
+        }
+        
+        .test-info p {
+            margin: 5px 0;
+            line-height: 1.4;
+        }
+        
+        .status {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        
+        .status.success {
+            background: #25D366;
+            color: white;
+        }
+        
+        .status.error {
+            background: #e74c3c;
+            color: white;
+        }
+        
+        /* Hero section - simplified for testing */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: url('assets/images/classroom-1.jpg') center/cover no-repeat;
+            background-attachment: fixed;
+            padding: 80px 20px;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(16, 36, 64, 0.9), rgba(37, 37, 37, 0.85));
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            max-width: 900px;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            color: #F5B51B;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        
+        .test-section {
+            padding: 60px 20px;
+            background: white;
+            text-align: center;
+        }
+        
+        .test-section h2 {
+            color: #102440;
+            margin-bottom: 20px;
+        }
+        
+        /* Mobile fixes */
+        @media (max-width: 992px) {
+            .hero {
+                background-attachment: scroll;
+                background-size: cover;
+                background-position: center center;
+                background-repeat: no-repeat;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+                min-height: 100vh;
+            }
+            
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+        }
+        
+        @media (max-width: 414px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+            }
+        }
+        
+        @media (max-width: 390px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+            }
+        }
+        
+        @media (max-width: 375px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+            }
+        }
+        
+        @media (max-width: 320px) {
+            .hero {
+                background-attachment: scroll !important;
+                background-size: cover !important;
+                background-position: center center !important;
+            }
+            
+            .hero h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Test Info Panel -->
+    <div class="test-info">
+        <h3>📱 Test Panel</h3>
+        <p><strong>Screen:</strong> <span id="screenWidth">-</span>px</p>
+        <p><strong>Device:</strong> <span id="deviceType">-</span></p>
+        <p><strong>Browser:</strong> <span id="browserName">-</span></p>
+        <p id="status" class="status">Testing...</p>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Hero Background Test</h1>
+            <p>If you can see this text clearly on a classroom background image, the fix is working correctly!</p>
+            <p><strong>✓ Background visible?</strong><br>
+            <strong>✓ Text readable?</strong><br>
+            <strong>✓ Full screen coverage?</strong></p>
+        </div>
+    </section>
+
+    <!-- Test Content -->
+    <section class="test-section">
+        <h2>Test Instructions</h2>
+        <p>Scroll down and back up. The background should remain visible throughout.</p>
+        <p style="margin-top: 20px;"><strong>Desktop:</strong> Background should stay fixed (parallax effect)</p>
+        <p><strong>Mobile/Tablet:</strong> Background should scroll with content</p>
+    </section>
+
+    <section class="test-section" style="background: #EAF6FF;">
+        <h2>✅ Success Checklist</h2>
+        <div style="text-align: left; max-width: 600px; margin: 0 auto;">
+            <p>✓ Classroom background image is visible</p>
+            <p>✓ Text is readable (white on dark gradient)</p>
+            <p>✓ Title is gold colored (#F5B51B)</p>
+            <p>✓ Image covers full screen width</p>
+            <p>✓ Image is centered</p>
+            <p>✓ No white gaps at edges</p>
+            <p>✓ Scrolls smoothly</p>
+        </div>
+    </section>
+
+    <script>
+        // Update screen info
+        function updateScreenInfo() {
+            const width = window.innerWidth;
+            document.getElementById('screenWidth').textContent = width;
+            
+            // Determine device type
+            let deviceType = 'Desktop';
+            if (width <= 320) deviceType = 'Very Small Mobile (320px)';
+            else if (width <= 375) deviceType = 'Small Mobile (375px)';
+            else if (width <= 390) deviceType = 'Mobile (390px)';
+            else if (width <= 414) deviceType = 'Large Mobile (414px)';
+            else if (width <= 768) deviceType = 'Tablet (768px)';
+            else if (width <= 992) deviceType = 'Large Tablet (992px)';
+            else if (width <= 1366) deviceType = 'Laptop';
+            
+            document.getElementById('deviceType').textContent = deviceType;
+            
+            // Detect browser
+            const ua = navigator.userAgent;
+            let browser = 'Unknown';
+            if (ua.includes('Firefox')) browser = 'Firefox';
+            else if (ua.includes('Safari') && !ua.includes('Chrome')) browser = 'Safari';
+            else if (ua.includes('Chrome')) browser = 'Chrome';
+            else if (ua.includes('Edge')) browser = 'Edge';
+            
+            document.getElementById('browserName').textContent = browser;
+        }
+        
+        // Check if background is loaded
+        function checkBackgroundLoaded() {
+            const hero = document.querySelector('.hero');
+            const bgImage = window.getComputedStyle(hero).backgroundImage;
+            
+            if (bgImage && bgImage !== 'none') {
+                document.getElementById('status').textContent = '✓ Working';
+                document.getElementById('status').className = 'status success';
+            } else {
+                document.getElementById('status').textContent = '✗ No Image';
+                document.getElementById('status').className = 'status error';
+            }
+        }
+        
+        // Run tests
+        updateScreenInfo();
+        window.addEventListener('resize', updateScreenInfo);
+        
+        // Check background after short delay to allow image to load
+        setTimeout(checkBackgroundLoaded, 500);
+        
+        // Log to console
+        console.log('MEL & MTP Mobile Hero Test');
+        console.log('Screen Width:', window.innerWidth + 'px');
+        console.log('User Agent:', navigator.userAgent);
+    </script>
+</body>
+</html>
