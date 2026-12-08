@@ -5,8 +5,9 @@
 
 // Configuration
 const CONFIG = {
-    whatsappNumber: '27764501868', // Can be changed easily
-    whatsappDefaultMessage: 'Hello MEL & MTP, I would like to enquire about your extra lessons and educational programmes.'
+    whatsappNumber: '27765202005', // Primary WhatsApp number
+    whatsappSecondary: '27764501868', // Secondary WhatsApp number
+    whatsappDefaultMessage: 'Hello MEL & MTP, I would like to enquire about your intervention classes and educational programmes.'
 };
 
 /* ===================================

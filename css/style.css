@@ -8,13 +8,13 @@
    =================================== */
 :root {
     /* Colors */
-    --primary-gold: #F5B51B;
-    --charcoal-black: #252525;
+    --primary-gold: #C9A04A;
+    --charcoal-black: #101010;
     --light-blue: #EAF6FF;
     --white: #FFFFFF;
-    --dark-navy: #102440;
+    --dark-navy: #10283F;
     --success-green: #25D366;
-    --text-dark: #333333;
+    --text-dark: #101010;
     --text-light: #666666;
     --border-color: #e0e0e0;
     
@@ -767,6 +767,15 @@ h4 { font-size: 1.25rem; }
 /* ===================================
    16. CALL TO ACTION
    =================================== */
+.book-us-section {
+    text-align: center;
+}
+
+.book-us-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
 .cta-section {
     text-align: center;
 }
